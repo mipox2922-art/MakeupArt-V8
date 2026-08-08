@@ -1,0 +1,54 @@
+# ========================================
+# 1. SIRI NA USALAMA (MUHIMU SANA)
+# ========================================
+.env
+.env.*
+!*.example
+*.pem
+secrets.json
+
+# ========================================
+# 2. PYTHON & FASTAPI (BACKEND)
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments (Usipandishe hizi)
+venv/
+env/
+.venv/
+Scripts/
+
+# Testing na Logs
+.pytest_cache/
+*.log
+
+# ========================================
+# 3. FLUTTER & DART (MOBILE APP)
+# ========================================
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+pubspec.lock
+
+# ========================================
+# 4. DOCKER & DATABASE DATA
+# ========================================
+# Zuia kupandisha data halisi za database kama unatumia local volumes
+pgdata/
+postgres_data/
+db_data/
+
+# ========================================
+# 5. IDEs & SYSTEM FILES (VS CODE, MAC, ETC)
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
